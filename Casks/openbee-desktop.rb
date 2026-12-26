@@ -1,11 +1,11 @@
 cask "openbee-desktop" do
   arch arm: "arm64", intel: "amd64"
 
-  version "1.0.24"
-  sha256 arm:   "c33dfdf2a34508d99c99a4f8bd0d3809c3e4397764b643118d36d09c6f8dac2c",
-         intel: "3c8d131d969363ea9f193d43edaee49297f0a12f2f9dfec6400e01317218be54"
+  version "1.0.25"
+  sha256 arm:   "502d9d78a0a20a14e0eb09264ba13232523a9d2f05308d73153d1484547dd85b",
+         intel: "6048cd5cc81a905d0410236f461bcd5b0ffb767c6f2129ef4518e28897520bbe"
 
-  url "https://github.com/theopenbee/openbee/releases/download/v1.0.24/openbee-desktop-1.0.24-darwin-#{arch}.zip"
+  url "https://github.com/theopenbee/openbee/releases/download/v1.0.25/openbee-desktop-1.0.25-darwin-#{arch}.zip"
   name "OpenBee"
   desc "Desktop app with the OpenBee server built in"
   homepage "https://github.com/theopenbee/openbee"
